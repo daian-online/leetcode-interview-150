@@ -14,32 +14,8 @@ The goal of this repository is to:
 ## Language
 
 - Python 3
-
-## Repository Structure
-
-```
-.
-├── Array & String/
-├── Two Pointers/
-├── Sliding Window/
-├── Hashmap/
-├── Intervals/
-├── Stack/
-├── Linked List/
-├── Binary Tree/
-├── Graph/
-├── Heap/
-├── Backtracking/
-├── Dynamic Programming/
-└── ...
-```
-
-Each solution includes:
-
-- Clean Python implementation
-- Time complexity
-- Space complexity
-- Brief explanation (when needed)
+- Rust
+- C++
 
 ## Progress
 
@@ -66,3 +42,4 @@ Each solution includes:
 ## License
 
 This repository is intended for learning and interview preparation.
+
