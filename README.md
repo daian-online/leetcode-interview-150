@@ -14,7 +14,6 @@ The goal of this repository is to:
 ## Language
 
 - Python 3
-- Rust
 - C++
 
 ## Progress
